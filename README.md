@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-SAAS-App-Provisioning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-SAAS-App-Provisioning?style=flat-square&logo=github&label=Stars" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-SAAS-App-Provisioning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-SAAS-App-Provisioning?style=flat-square&logo=github&label=Stars" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-SAAS-App-Provisioning/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-SAAS-App-Provisioning?style=flat-square&logo=github&label=Forks" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-SAAS-App-Provisioning/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-SAAS-App-Provisioning?style=flat-square&logo=github&label=Issues" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-SAAS-App-Provisioning/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-SAAS-App-Provisioning?style=flat-square&label=License" alt="License" /></a>
@@ -79,7 +79,7 @@ The **SaaS Management & Identity Provisioning** market is estimated at **$12.4B 
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** | [![GitHub Repo stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social)](https://github.com/keycloak/keycloak/stargazers) | CNCF incubating open-source Identity and Access Management server supporting federated HR/LDAP user sync, group-based role mapping, SSO, and event listeners for provisioning. |
 | **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** | [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social)](https://github.com/n8n-io/n8n/stargazers) | Fair-code/open-source workflow automation platform (BetterCloud/Torii automation alternative) with 400+ SaaS integrations for zero-touch onboarding/offboarding playbooks triggered by HRIS webhooks. |
@@ -109,7 +109,7 @@ The **SaaS Management & Identity Provisioning** market is estimated at **$12.4B 
 | **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** | [![GitHub Repo stars](https://img.shields.io/github/stars/osquery/osquery?style=social)](https://github.com/osquery/osquery/stargazers) | Open-source endpoint visibility platform for discovering unsanctioned desktop apps and browser extensions so IT can bring Shadow IT into managed provisioning. |
 | **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** | [![GitHub Repo stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social)](https://github.com/fleetdm/fleet/stargazers) | Open-source osquery fleet manager for discovering and managing unsanctioned software across endpoints. |
 
-> **Sorting**: By GitHub stars (descending) — most popular projects first. Each star badge links directly to the project's stargazers page.
+> **Sorting**: By GitHub_Stars (descending) — most popular projects first. Each Stars_Badge links directly to the project's stargazers page.
 
 ---
 
@@ -119,7 +119,7 @@ The **SaaS Management & Identity Provisioning** market is estimated at **$12.4B 
 2. Add your entry in the appropriate section (SaaS or Open-Source)
 3. Keep descriptions factual, concise, and link to official sites
 4. For SaaS: include pricing, free tier/trial details, and company size
-5. For Open-Source: include the star badge (auto-updated via shields.io)
+5. For Open-Source: include the Stars_Badge (auto-updated via shields.io)
 6. Submit a Pull Request
 
 ---
