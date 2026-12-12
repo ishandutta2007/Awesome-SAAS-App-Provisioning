@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#c9d1d9"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="x1" values="-1;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Pulse animation for dots -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="r" values="0.2;0.8;0.2" dur="2s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Floating particles animation -->
+    <style><![CDATA[
+      @keyframes float {
+        0%, 100% { transform: translateY(0) translateX(0); opacity: 0.3; }
+        25% { transform: translateY(-15px) translateX(10px); opacity: 0.8; }
+        50% { transform: translateY(-5px) translateX(-5px); opacity: 0.5; }
+        75% { transform: translateY(-20px) translateX(5px); opacity: 0.9; }
+      }
+      @keyframes pulse {
+        0%, 100% { r: 3; opacity: 0.4; }
+        50% { r: 8; opacity: 0.1; }
+      }
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      .particle { animation: float 6s ease-in-out infinite; }
+      .pulse-ring { animation: pulse 3s ease-in-out infinite; }
+      .rotate-slow { animation: rotate 20s linear infinite; }
+      .shimmer { animation: shimmer 2s ease-in-out infinite; }
+    ]]></style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+  
+  <!-- Animated flowing line across top -->
+  <path d="M0,2 Q600,0 1200,2" fill="none" stroke="url(#flowGradient)" stroke-width="2" opacity="0.6">
+    <animate attributeName="d" values="M0,2 Q600,0 1200,2; M0,2 Q600,15 1200,2; M0,2 Q600,0 1200,2" dur="4s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Animated flowing line across bottom -->
+  <path d="M0,278 Q600,280 1200,278" fill="none" stroke="url(#flowGradient)" stroke-width="2" opacity="0.4">
+    <animate attributeName="d" values="M0,278 Q600,280 1200,278; M0,278 Q600,265 1200,278; M0,278 Q600,280 1200,278" dur="4s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Floating geometric shapes (background decoration) -->
+  <g opacity="0.15" class="rotate-slow">
+    <!-- Hexagon -->
+    <polygon points="100,50 140,30 180,50 180,90 140,110 100,90" fill="none" stroke="#58a6ff" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-10; 0,0" dur="8s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <!-- Triangle -->
+    <polygon points="300,60 340,20 380,60" fill="none" stroke="#a371f7" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -15,15; 0,0" dur="7s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <!-- Square rotated -->
+    <rect x="500" y="40" width="50" height="50" fill="none" stroke="#f78166" stroke-width="1.5" transform="rotate(45 525,65)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 10,-20; 0,0" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    
+    <!-- Circle -->
+    <circle cx="750" cy="70" r="25" fill="none" stroke="#58a6ff" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -20,10; 0,0" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Diamond -->
+    <polygon points="950,70 980,40 1010,70 980,100" fill="none" stroke="#a371f7" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 15,-15; 0,0" dur="8s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <!-- Pentagon -->
+    <polygon points="1100,50 1130,30 1155,50 1140,80 1110,80" fill="none" stroke="#f78166" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -10,20; 0,0" dur="7s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Animated particles floating around -->
+  <g class="particle">
+    <circle cx="80" cy="180" r="3" fill="#58a6ff" opacity="0.6">
+      <animate attributeName="cy" values="180;150;190;180" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="80;95;70;80" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="200" r="2" fill="#a371f7" opacity="0.5">
+      <animate attributeName="cy" values="200;170;210;200" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="200;215;190;200" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="160" r="4" fill="#f78166" opacity="0.4">
+      <animate attributeName="cy" values="160;130;175;160" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="350;365;340;350" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="190" r="3" fill="#58a6ff" opacity="0.5">
+      <animate attributeName="cy" values="190;160;205;190" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="850;865;840;850" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="170" r="2" fill="#a371f7" opacity="0.5">
+      <animate attributeName="cy" values="170;140;185;170" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1000;1015;990;1000" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="210" r="4" fill="#f78166" opacity="0.4">
+      <animate attributeName="cy" values="210;180;225;210" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1115;1090;1100" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Pulse rings emanating from center-ish -->
+  <g class="pulse-ring">
+    <circle cx="600" cy="140" r="3" fill="none" stroke="#58a6ff" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" values="3;80;3" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="140" r="3" fill="none" stroke="#a371f7" stroke-width="1.5" opacity="0.4">
+      <animate attributeName="r" values="3;120;3" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="5s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="2s"/>
+    </circle>
+  </g>
+  
+  <!-- Connection lines animation (representing provisioning flows) -->
+  <g stroke="#58a6ff" stroke-width="1.5" opacity="0.3" fill="none">
+    <path d="M150,140 Q300,100 450,140">
+      <animate attributeName="stroke-dasharray" values="0,200; 100,100; 200,0" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" values="200;0;-200" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M750,140 Q900,180 1050,140" stroke="#a371f7">
+      <animate attributeName="stroke-dasharray" values="0,200; 100,100; 200,0" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" values="200;0;-200" dur="3s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="1s"/>
+    </path>
+    <path d="M150,140 Q300,180 450,140" stroke="#f78166" opacity="0.2">
+      <animate attributeName="stroke-dasharray" values="0,200; 100,100; 200,0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" values="200;0;-200" dur="4s" repeatCount="indefinite"/>
+      <set attributeName="begin" value="0.5s"/>
+    </path>
+  </g>
+  
+  <!-- Left accent bar -->
+  <rect x="60" y="80" width="4" height="120" rx="2" fill="url(#titleGradient)">
+    <animate attributeName="height" values="120;80;120" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="80;100;80" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Right accent bar -->
+  <rect x="1136" y="80" width="4" height="120" rx="2" fill="url(#titleGradient)">
+    <animate attributeName="height" values="120;80;120" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="80;100;80" dur="3s" repeatCount="indefinite"/>
+    <set attributeName="begin" value="1.5s"/>
+  </rect>
+  
+  <!-- MAIN TITLE - Always in foreground -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-1.5" paint-order="stroke fill">
+    Awesome-SAAS-App-Provisioning
+  </text>
+  
+  <!-- Title glow effect -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.3" letter-spacing="-1.5" paint-order="stroke fill">
+    Awesome-SAAS-App-Provisioning
+  </text>
+  
+  <!-- SUBTITLE - Always in foreground -->
+  <text x="600" y="180" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
+    🚀 Curated SaaS/Enterprise Platforms & Open-Source Projects for Automated Identity Lifecycle Management
+  </text>
+  
+  <!-- Badges row -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">
+    <!-- Badge 1 -->
+    <g transform="translate(300, 220)">
+      <rect x="0" y="0" width="140" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="70" y="16" text-anchor="middle" fill="#58a6ff" font-size="11">SCIM 2.0 Ready</text>
+    </g>
+    
+    <!-- Badge 2 -->
+    <g transform="translate(460, 220)">
+      <rect x="0" y="0" width="130" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite" begin="0.3s"/>
+      </rect>
+      <text x="65" y="16" text-anchor="middle" fill="#a371f7" font-size="11">IGA Compliant</text>
+    </g>
+    
+    <!-- Badge 3 -->
+    <g transform="translate(610, 220)">
+      <rect x="0" y="0" width="140" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+      </rect>
+      <text x="70" y="16" text-anchor="middle" fill="#f78166" font-size="11">Zero-Touch JML</text>
+    </g>
+    
+    <!-- Badge 4 -->
+    <g transform="translate(770, 220)">
+      <rect x="0" y="0" width="130" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite" begin="0.9s"/>
+      </rect>
+      <text x="65" y="16" text-anchor="middle" fill="#3fb950" font-size="11">License Reclaim</text>
+    </g>
+    
+    <!-- Badge 5 -->
+    <g transform="translate(920, 220)">
+      <rect x="0" y="0" width="120" height="24" rx="12" fill="#21262d" stroke="#30363d" stroke-width="1">
+        <animate attributeName="opacity" values="1;0.7;1" dur="2s" repeatCount="indefinite" begin="1.2s"/>
+      </rect>
+      <text x="60" y="16" text-anchor="middle" fill="#d2a8ff" font-size="11">Self-Service</text>
+    </g>
+  </g>
+  
+  <!-- Bottom tech tags -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="500" fill="#8b949e" opacity="0.8">
+    <text x="600" y="255" text-anchor="middle" letter-spacing="1">
+      HRIS → SCIM → SaaS Apps  •  Joiner / Mover / Leaver  •  Role-Based Access  •  Shadow IT Discovery
+    </text>
+  </g>
+  
+  <!-- Corner decorative elements -->
+  <!-- Top-left corner -->
+  <g transform="translate(20,20)" opacity="0.4">
+    <path d="M0,0 L30,0 M0,0 L0,30" stroke="#58a6ff" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0,30; 30,0" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Top-right corner -->
+  <g transform="translate(1150,20)" opacity="0.4">
+    <path d="M0,0 L-30,0 M0,0 L0,30" stroke="#a371f7" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0,30; 30,0" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </path>
+  </g>
+  
+  <!-- Bottom-left corner -->
+  <g transform="translate(20,230)" opacity="0.4">
+    <path d="M0,0 L30,0 M0,0 L0,-30" stroke="#f78166" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0,30; 30,0" dur="2s" repeatCount="indefinite" begin="1s"/>
+    </path>
+  </g>
+  
+  <!-- Bottom-right corner -->
+  <g transform="translate(1150,230)" opacity="0.4">
+    <path d="M0,0 L-30,0 M0,0 L0,-30" stroke="#3fb950" stroke-width="2" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0,30; 30,0" dur="2s" repeatCount="indefinite" begin="1.5s"/>
+    </path>
+  </g>
+</svg>
