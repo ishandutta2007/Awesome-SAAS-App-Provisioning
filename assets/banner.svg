@@ -203,7 +203,7 @@
   
   <!-- SUBTITLE - Always in foreground -->
   <text x="600" y="180" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
-    🚀 Curated SaaS/Enterprise Platforms & Open-Source Projects for Automated Identity Lifecycle Management
+    🚀 Curated SaaS/Enterprise Platforms &amp; Open-Source Projects for Automated Identity Lifecycle Management
   </text>
   
   <!-- Badges row -->
